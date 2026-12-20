@@ -50,10 +50,10 @@ jobs:
       - name: Clean disk space
         uses: rokibhasansagar/slimhub_actions@main
 
-      - name: ⚡ Setup 25GB Swap (For FullLTO)
+      - name: ⚡ Setup 22GB Swap (For FullLTO)
         uses: pierotofy/set-swap-space@master
         with:
-          swap-size-gb: 25
+          swap-size-gb: 22
 
       - name: Install tools
         run: |
